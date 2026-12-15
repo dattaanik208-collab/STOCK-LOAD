@@ -1,0 +1,9 @@
+row,item_code,status,note
+2,"A-100",corrected,"item code upper-cased; unit ""pcs"" -> ""PCS"""
+3,"B-200",corrected,"item code spaces tidied; quantity converted from text to number; name spaces tidied; unit ""Mtrs"" -> ""M"""
+4,"C-300",corrected,"unit ""Ltr"" -> ""L"""
+5,"",skipped,"item code is missing"
+6,"D-400",skipped,"quantity ""abc"" is not a number"
+7,"E-500",skipped,"quantity -3 is negative"
+8,"A-100",skipped,"duplicate of row 2"
+10,"F-600",loaded,"ok"

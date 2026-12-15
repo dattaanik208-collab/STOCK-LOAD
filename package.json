@@ -1,0 +1,25 @@
+{
+  "name": "stockroom-load-job",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "StockRoom Week 2: BullMQ background job that loads the client stock data file",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "inspect": "tsx src/inspect.ts",
+    "sample": "tsx src/makeSample.ts",
+    "worker": "tsx src/worker.ts",
+    "load": "tsx src/enqueue.ts",
+    "report": "tsx src/showDb.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "bullmq": "^5.34.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
